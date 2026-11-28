@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "fecha_ejecucion": "2026-11-27 14:29:48",
+    "fecha_ejecucion": "2026-11-28 13:16:07",
     "fuente": "https://www.seal.com.pe/clientes/SitePages/Cortes.aspx",
-    "fecha_base": "2026-11-27",
-    "fecha_inicio": "2026-11-26",
-    "fecha_fin": "2026-12-27",
+    "fecha_base": "2026-11-28",
+    "fecha_inicio": "2026-11-27",
+    "fecha_fin": "2026-12-28",
     "dias_atras": "1",
     "dias_adelante": "30",
     "metodo_ids": "REQUESTS_STATIC",
     "ids_detectados": "61",
     "eventos_totales_extraidos": "61",
     "eventos_guardados_en_rango": "7",
-    "output_dir": "/tmp/msealk-extraccion-q25ingr1"
+    "output_dir": "/tmp/msealk-extraccion-sauc2aoz"
   },
   "total": 7,
   "cortes": [
