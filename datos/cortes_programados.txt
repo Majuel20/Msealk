@@ -1,41 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-05 13:48:18
+fecha_ejecucion: 2026-12-06 13:44:22
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-05
-fecha_inicio: 2026-12-04
-fecha_fin: 2027-01-04
+fecha_base: 2026-12-06
+fecha_inicio: 2026-12-05
+fecha_fin: 2027-01-05
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 10
 eventos_totales_extraidos: 10
-eventos_guardados_en_rango: 2
-output_dir: /tmp/msealk-extraccion-r11v7r11
+eventos_guardados_en_rango: 1
+output_dir: /tmp/msealk-extraccion-qx34oegy
 ====================================================================================================
-
-====================================================================================================
-ID: 6200
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6200&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 04/12/2026
-Hora inicio: 09:00
-Hora fin: 11:00
-Distrito: La Joya, de La Joya
-Zona afectada: Urbanizaciones del Distrito de La Joya: La Flavia, Cerrito Buena Vista, Riego La Joya, Lateral 4 y granjas.
-Motivo: Conexión de nuevo sistema de utilización
-Ubicación: Circuito : La Joya desde CC - 260221
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 8634, 6709, 6710, 6711, 10303, 10304, 10305 y 10306.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-VIERNES 04 DE DICIEMBRE DE 2026:
-Circuito : La Joya desde CC - 260221.
-Hora : 09:00 a 11:00 Hrs.
-Motivo : Conexión de nuevo sistema de utilización
-Zonas afectadas: Urbanizaciones del Distrito de La Joya: La Flavia, Cerrito Buena Vista, Riego La Joya, Lateral 4 y granjas.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8634, 6709, 6710, 6711, 10303, 10304, 10305 y 10306.
 
 ====================================================================================================
 ID: 6201

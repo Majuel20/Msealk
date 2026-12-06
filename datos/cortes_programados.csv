@@ -1,11 +1,4 @@
 ﻿id,fecha,hora_inicio,hora_fin,distrito,zona_afectada,motivo,ubicacion,titulo,subestaciones,descripcion,categoria,todo_el_dia,periodicidad,datos_adjuntos,tipo_contenido,creado,modificado,creado_por,modificado_por,inicio_raw,fin_raw,inicio_iso,fin_iso,url,fuente_extraccion,hash
-6200,04/12/2026,09:00,11:00,"La Joya, de La Joya","Urbanizaciones del Distrito de La Joya: La Flavia, Cerrito Buena Vista, Riego La Joya, Lateral 4 y granjas.",Conexión de nuevo sistema de utilización,Circuito : La Joya desde CC - 260221,MANTENIMIENTO DE REDES.,"8634, 6709, 6710, 6711, 10303, 10304, 10305 y 10306.","MANTENIMIENTO DE REDES.
-VIERNES 04 DE DICIEMBRE DE 2026:
-Circuito : La Joya desde CC - 260221.
-Hora : 09:00 a 11:00 Hrs.
-Motivo : Conexión de nuevo sistema de utilización
-Zonas afectadas: Urbanizaciones del Distrito de La Joya: La Flavia, Cerrito Buena Vista, Riego La Joya, Lateral 4 y granjas.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8634, 6709, 6710, 6711, 10303, 10304, 10305 y 10306.",,,,,Evento,el 02/12/2026 9:19 por Cuenta del sistema,02/12/2026 9:19,Cuenta del sistema,Cuenta del sistema,04/12/2026 9:00,04/12/2026 11:00,2026-12-04T09:00:00,2026-12-04T11:00:00,https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6200&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx,DISPFORM_REQUESTS,707e93e9db221c22cdb40e31f2eec8ec51ae7c094ea0cb9b15b0ac2393816473
 6201,07/12/2026,07:30,15:30,"José Luis Bustamante, Rivero, de José Luis Bustamante","Urbanizaciones del Distrito de José Luis Bustamante y Rivero: Conjunto Residencial de Vivienda Condominio Av. Pizarro 115, Urb. Embajadores.",Instalación de red provisional en Media Tensión para la construcción de una nueva subestación eléctrica caseta.,Circuito : Porongoche desde BC - 200528.,MANTENIMIENTO DE REDES.,5916 y 5071.,"MANTENIMIENTO DE REDES.
 LUNES 07 DE DICIEMBRE DE 2026:
 Circuito : Porongoche desde BC - 200528.
