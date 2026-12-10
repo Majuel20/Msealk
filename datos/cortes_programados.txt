@@ -1,38 +1,107 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-08 16:57:18
+fecha_ejecucion: 2026-12-09 19:55:52
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-08
-fecha_inicio: 2026-12-07
-fecha_fin: 2027-01-07
+fecha_base: 2026-12-09
+fecha_inicio: 2026-12-08
+fecha_fin: 2027-01-08
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
-ids_detectados: 10
-eventos_totales_extraidos: 10
-eventos_guardados_en_rango: 1
-output_dir: /tmp/msealk-extraccion-9d6bhfbm
+ids_detectados: 14
+eventos_totales_extraidos: 14
+eventos_guardados_en_rango: 4
+output_dir: /tmp/msealk-extraccion-3ibsjmer
 ====================================================================================================
 
 ====================================================================================================
-ID: 6201
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6201&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 07/12/2026
+ID: 6204
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6204&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 10/12/2026
 Hora inicio: 07:30
-Hora fin: 15:30
-Distrito: José Luis Bustamante, Rivero, de José Luis Bustamante
-Zona afectada: Urbanizaciones del Distrito de José Luis Bustamante y Rivero: Conjunto Residencial de Vivienda Condominio Av. Pizarro 115, Urb. Embajadores.
-Motivo: Instalación de red provisional en Media Tensión para la construcción de una nueva subestación eléctrica caseta.
-Ubicación: Circuito : Porongoche desde BC - 200528.
+Hora fin: 14:30
+Distrito: Mollebaya, de Mollebaya
+Zona afectada: Urbanizaciones del Distrito de Mollebaya: Alcosa, Ladrilleros Cono Sur, Ladrilleros Cono Sur Arequipa, Nuevo Horizonte, Pecuarias y Procesos Industriales Afines del Sur Coopinsur, Virgen de Chapi.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Yarabamba desde REC - 060203.
 Título: MANTENIMIENTO DE REDES.
-Subestaciones: 5916 y 5071.
+Subestaciones: 1153, 1165, 2243, 3942, 3717, 4359, 2843, 1130, 1137, 5625, 4093, 5855, 5059, 4585, 4612, 2897, 4917, 5093, 5146, 5011, 5273, 4442, 5240, 5551, 5587, 5488, 5608, 5714, 5706, 5738, 4441, 5806, 5930, 1154.
 Fuente extracción: DISPFORM_REQUESTS
 
 Descripción completa:
 MANTENIMIENTO DE REDES.
-LUNES 07 DE DICIEMBRE DE 2026:
-Circuito : Porongoche desde BC - 200528.
-Hora : 07:30 a 15:30 Hrs.
-Motivo : Instalación de red provisional en Media Tensión para la construcción de una nueva subestación eléctrica caseta.
-Zonas afectadas: Urbanizaciones del Distrito de José Luis Bustamante y Rivero: Conjunto Residencial de Vivienda Condominio Av. Pizarro 115, Urb. Embajadores.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 5916 y 5071.
+JUEVES 10 DE DICIEMBRE DE 2026:
+Circuito : Yarabamba desde REC - 060203.
+Hora : 07:30 a 14:30 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del Distrito de Mollebaya: Alcosa, Ladrilleros Cono Sur, Ladrilleros Cono Sur Arequipa, Nuevo Horizonte, Pecuarias y Procesos Industriales Afines del Sur Coopinsur, Virgen de Chapi.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1153, 1165, 2243, 3942, 3717, 4359, 2843, 1130, 1137, 5625, 4093, 5855, 5059, 4585, 4612, 2897, 4917, 5093, 5146, 5011, 5273, 4442, 5240, 5551, 5587, 5488, 5608, 5714, 5706, 5738, 4441, 5806, 5930, 1154.
+
+====================================================================================================
+ID: 6205
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6205&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 10/12/2026
+Hora inicio: 08:00
+Hora fin: 16:00
+Distrito: Cocachacra, de Cocachacra
+Zona afectada: Urbanizaciones del Distrito de Cocachacra: Avis Alto Veracruz, Cocachacra, El Canto, Tupac Amaru, Veracruz Grande, Villa del Valle.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Alto Cocachacra desde BC - 200184.
+Título: MANTENIMIENTO DE REDES. SUSPENDIDO
+Subestaciones: 
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+VIERNES 11 DE DICIEMBRE DE 2026:
+Circuito : Alto Cocachacra desde BC - 200184.
+Hora : 08:00 a 16:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del Distrito de Cocachacra: Avis Alto Veracruz, Cocachacra, El Canto, Tupac Amaru, Veracruz Grande, Villa del Valle.
+Subestaciones de Distribución S.E. involucradas según zonas afectadas líneas arriba: 8207, 8209, 8212, 8208, 8498, 8648, 8380, 8393, 8236, 8252, 8237, 8665, 8211, 8692, 8669.
+
+====================================================================================================
+ID: 6202
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6202&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 11/12/2026
+Hora inicio: 08:00
+Hora fin: 15:00
+Distrito: Characato, Chiguata, Paucarpata, San Juan de Tarucani, de Characato, de Chiguata, de Paucarpata, de San Juan de Tarucani
+Zona afectada: Urbanizaciones del Distrito de Characato: Mosopuquio, Urbanizaciones del Distrito de Chiguata: Agua Salada, Anexo Cangallo, Anexo Cari Cari, Anexo La Rinconada, Anexo Quillocona, Anexo Villa Santa Maria, Buena Vista, Cacayaco, Cerrito Benavente, Chiguata, Collamarca, Contune, El Arenal, Espiritu Santo, Irrigacion Santa Maria II, La Bedoya, La Capilla, Miraflores, Tilumpaya, Villa Encanto, Urbanizaciones del Distrito de Paucarpata: Santo Domingo y San Bernardo, Urbanizaciones del Distrito de San Juan de Tarucani: Salinas Huito, San Juan de Tarucani.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : [508] CHIGUATA.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 3027, 3028, 3029, 2138, 3077, 1890, 2103, 3357, 2137, 2136, 2168, 2144, 2037, 2376, 3949, 3951, 3953, 3950, 3952, 1859, 4206, 4250, 4261, 4260, 4264, 4266, 4265, 4267, 4541, 4223, 4224, 4658, 4715, 4769, 4936, 4959, 5050, 5305, 5307, 5365, 5364, 5652, 5702, 5687, 5782, 5599, 5801, 10042, 10184, 5306, 5308, 10193
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+VIERNES 11 DE DICIEMBRE DE 2026:
+Circuito : [508] CHIGUATA.
+Hora : 08:00 a 15:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del Distrito de Characato: Mosopuquio, Urbanizaciones del Distrito de Chiguata: Agua Salada, Anexo Cangallo, Anexo Cari Cari, Anexo La Rinconada, Anexo Quillocona, Anexo Villa Santa Maria, Buena Vista, Cacayaco, Cerrito Benavente, Chiguata, Collamarca, Contune, El Arenal, Espiritu Santo, Irrigacion Santa Maria II, La Bedoya, La Capilla, Miraflores, Tilumpaya, Villa Encanto, Urbanizaciones del Distrito de Paucarpata: Santo Domingo y San Bernardo, Urbanizaciones del Distrito de San Juan de Tarucani: Salinas Huito, San Juan de Tarucani.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3027, 3028, 3029, 2138, 3077, 1890, 2103, 3357, 2137, 2136, 2168, 2144, 2037, 2376, 3949, 3951, 3953, 3950, 3952, 1859, 4206, 4250, 4261, 4260, 4264, 4266, 4265, 4267, 4541, 4223, 4224, 4658, 4715, 4769, 4936, 4959, 5050, 5305, 5307, 5365, 5364, 5652, 5702, 5687, 5782, 5599, 5801, 10042, 10184, 5306, 5308, 10193
+
+====================================================================================================
+ID: 6203
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6203&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 11/12/2026
+Hora inicio: 08:00
+Hora fin: 13:00
+Distrito: Cayma, de Cayma
+Zona afectada: Urbanizaciones del Distrito de Cayma: Advidge, Boulevard Los Arces, Colegio de Ingenieros, Conjunto Multifamiliar Edifica Inversiones del Sur, Quinta Los Andenes de Cayma, Quinta Residencial Mediterráneo, Residencial Los Arces, Residencial Santa Elisa.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Alto Cayma desde BC - 070108.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 1499, 3238, 3870, 1637, 2974, 5290, 1645, 3799, 3800, 1519, 4691, 4739, 4942, 5413, 5617, 1828.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+VIERNES 11 DE DICIEMBRE DE 2026:
+Circuito : Alto Cayma desde BC - 070108.
+Hora : 08:00 a 13:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del Distrito de Cayma: Advidge, Boulevard Los Arces, Colegio de Ingenieros, Conjunto Multifamiliar Edifica Inversiones del Sur, Quinta Los Andenes de Cayma, Quinta Residencial Mediterráneo, Residencial Los Arces, Residencial Santa Elisa.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1499, 3238, 3870, 1637, 2974, 5290, 1645, 3799, 3800, 1519, 4691, 4739, 4942, 5413, 5617, 1828.
