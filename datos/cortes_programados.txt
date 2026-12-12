@@ -1,17 +1,17 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-10 22:30:53
+fecha_ejecucion: 2026-12-11 22:23:56
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-10
-fecha_inicio: 2026-12-09
-fecha_fin: 2027-01-09
+fecha_base: 2026-12-11
+fecha_inicio: 2026-12-10
+fecha_fin: 2027-01-10
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 14
 eventos_totales_extraidos: 14
 eventos_guardados_en_rango: 4
-output_dir: /tmp/msealk-extraccion-9hb5a74f
+output_dir: /tmp/msealk-extraccion-5b_95zda
 ====================================================================================================
 
 ====================================================================================================
