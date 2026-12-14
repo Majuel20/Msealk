@@ -1,61 +1,155 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-12 21:01:13
+fecha_ejecucion: 2026-12-13 20:56:15
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-12
-fecha_inicio: 2026-12-11
-fecha_fin: 2027-01-11
+fecha_base: 2026-12-13
+fecha_inicio: 2026-12-12
+fecha_fin: 2027-01-12
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
-ids_detectados: 14
-eventos_totales_extraidos: 14
-eventos_guardados_en_rango: 2
-output_dir: /tmp/msealk-extraccion-f_d043g5
+ids_detectados: 20
+eventos_totales_extraidos: 20
+eventos_guardados_en_rango: 6
+output_dir: /tmp/msealk-extraccion-_t43u53m
 ====================================================================================================
 
 ====================================================================================================
-ID: 6202
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6202&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 11/12/2026
-Hora inicio: 08:00
-Hora fin: 15:00
-Distrito: Characato, Chiguata, Paucarpata, San Juan de Tarucani, de Characato, de Chiguata, de Paucarpata, de San Juan de Tarucani
-Zona afectada: Urbanizaciones del Distrito de Characato: Mosopuquio, Urbanizaciones del Distrito de Chiguata: Agua Salada, Anexo Cangallo, Anexo Cari Cari, Anexo La Rinconada, Anexo Quillocona, Anexo Villa Santa Maria, Buena Vista, Cacayaco, Cerrito Benavente, Chiguata, Collamarca, Contune, El Arenal, Espiritu Santo, Irrigacion Santa Maria II, La Bedoya, La Capilla, Miraflores, Tilumpaya, Villa Encanto, Urbanizaciones del Distrito de Paucarpata: Santo Domingo y San Bernardo, Urbanizaciones del Distrito de San Juan de Tarucani: Salinas Huito, San Juan de Tarucani.
+ID: 6209
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6209&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 13/12/2026
+Hora inicio: 07:30
+Hora fin: 14:30
+Distrito: Characato, Jose Luis Bustamante, Rivero, Paucarpata, Sabandía, de Characato, de Jose Luis Bustamante, de Paucarpata, de Sabandía
+Zona afectada: Urbanizaciones del Distrito de Characato: Nopal, Urbanizaciones del Distrito de Jose Luis Bustamante y Rivero: Simón Bolívar, Villa Aurora, Urbanizaciones del Distrito de Paucarpata: Simón Bolívar, Urbanizaciones del Distrito de Sabandía: Ccoripata, Characato, Sabandia, Virgen de La Candelaria Zona A, Virgen de La Candelaria Zona B, Virgen de La Candelaria Zona C, Virgen de La Candelaria Zona D, Yumina.
 Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : [508] CHIGUATA.
+Ubicación: Circuito : [607] COLON.
 Título: MANTENIMIENTO DE REDES.
-Subestaciones: 3027, 3028, 3029, 2138, 3077, 1890, 2103, 3357, 2137, 2136, 2168, 2144, 2037, 2376, 3949, 3951, 3953, 3950, 3952, 1859, 4206, 4250, 4261, 4260, 4264, 4266, 4265, 4267, 4541, 4223, 4224, 4658, 4715, 4769, 4936, 4959, 5050, 5305, 5307, 5365, 5364, 5652, 5702, 5687, 5782, 5599, 5801, 10042, 10184, 5306, 5308, 10193
+Subestaciones: 1308, 2944, 2943, 2942, 2945, 1674, 2766, 2959, 2140, 1311, 2237, 2108, 2238, 3659, 3902, 3900, 1309, 2098, 2946, 1687, 2141, 2134, 3074, 3524, 1393, 1801, 1379, 1310, 2511, 4090, 4089, 4279, 4583, 4747, 4967, 5044, 5121, 5163, 5281, 5284, 5275, 5383, 5379, 5802, 5935, 5933, 10211, 10244, 3905, 1995, 2633, 1306, 1600, 2646, 1303, 1610, 2767, 1301, 4063, 4634, 5278, 5411, 5412, 5424, 5423, 4992, 5574, 10228, 5906.
 Fuente extracción: DISPFORM_REQUESTS
 
 Descripción completa:
 MANTENIMIENTO DE REDES.
-VIERNES 11 DE DICIEMBRE DE 2026:
-Circuito : [508] CHIGUATA.
-Hora : 08:00 a 15:00 Hrs.
+DOMINGO 13 DE DICIEMBRE DE 2026:
+Circuito : [607] COLON.
+Hora : 07:30 a 14:30 Hrs.
 Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del Distrito de Characato: Mosopuquio, Urbanizaciones del Distrito de Chiguata: Agua Salada, Anexo Cangallo, Anexo Cari Cari, Anexo La Rinconada, Anexo Quillocona, Anexo Villa Santa Maria, Buena Vista, Cacayaco, Cerrito Benavente, Chiguata, Collamarca, Contune, El Arenal, Espiritu Santo, Irrigacion Santa Maria II, La Bedoya, La Capilla, Miraflores, Tilumpaya, Villa Encanto, Urbanizaciones del Distrito de Paucarpata: Santo Domingo y San Bernardo, Urbanizaciones del Distrito de San Juan de Tarucani: Salinas Huito, San Juan de Tarucani.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3027, 3028, 3029, 2138, 3077, 1890, 2103, 3357, 2137, 2136, 2168, 2144, 2037, 2376, 3949, 3951, 3953, 3950, 3952, 1859, 4206, 4250, 4261, 4260, 4264, 4266, 4265, 4267, 4541, 4223, 4224, 4658, 4715, 4769, 4936, 4959, 5050, 5305, 5307, 5365, 5364, 5652, 5702, 5687, 5782, 5599, 5801, 10042, 10184, 5306, 5308, 10193
+Zonas afectadas: Urbanizaciones del Distrito de Characato: Nopal, Urbanizaciones del Distrito de Jose Luis Bustamante y Rivero: Simón Bolívar, Villa Aurora, Urbanizaciones del Distrito de Paucarpata: Simón Bolívar, Urbanizaciones del Distrito de Sabandía: Ccoripata, Characato, Sabandia, Virgen de La Candelaria Zona A, Virgen de La Candelaria Zona B, Virgen de La Candelaria Zona C, Virgen de La Candelaria Zona D, Yumina.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1308, 2944, 2943, 2942, 2945, 1674, 2766, 2959, 2140, 1311, 2237, 2108, 2238, 3659, 3902, 3900, 1309, 2098, 2946, 1687, 2141, 2134, 3074, 3524, 1393, 1801, 1379, 1310, 2511, 4090, 4089, 4279, 4583, 4747, 4967, 5044, 5121, 5163, 5281, 5284, 5275, 5383, 5379, 5802, 5935, 5933, 10211, 10244, 3905, 1995, 2633, 1306, 1600, 2646, 1303, 1610, 2767, 1301, 4063, 4634, 5278, 5411, 5412, 5424, 5423, 4992, 5574, 10228, 5906.
 
 ====================================================================================================
-ID: 6203
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6203&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 11/12/2026
+ID: 6210
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6210&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 13/12/2026
 Hora inicio: 08:00
-Hora fin: 13:00
-Distrito: Cayma, de Cayma
-Zona afectada: Urbanizaciones del Distrito de Cayma: Advidge, Boulevard Los Arces, Colegio de Ingenieros, Conjunto Multifamiliar Edifica Inversiones del Sur, Quinta Los Andenes de Cayma, Quinta Residencial Mediterráneo, Residencial Los Arces, Residencial Santa Elisa.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : Alto Cayma desde BC - 070108.
+Hora fin: 16:00
+Distrito: Cabanaconde, Choco, Huambo, Tapay, de Cabanaconde, de Choco, de Huambo, de Tapay
+Zona afectada: Urbanizaciones del distrito de Cabanaconde: Cabanaconde, Cerro El Mirador, Joyas, Media Luna, Pirachapampa, Sangalle, Villa El Colca, Urbanizaciones del distrito de Choco: Choco, Gilla, Humahuato, Llanca, Llatica, Miña, Pachauma, Pallca, Sihuincha, Soro, Ucuchachas, Urbanizaciones del distrito de Huambo: Chinini, Huambo, Urbanizaciones del distrito de Tapay: Anexo El Fure, Anexo San Juan de Chuccho, Barrio Santiago, Belen, Cosñirhua, Malata, Paclla, Puquio, San Juan de Chuccho, Tapay, Tocallo, Turuña.
+Motivo: Mantenimiento de redes de Media Tensión.
+Ubicación: Circuito : Callalli 22.9 desde REC - 200553.
 Título: MANTENIMIENTO DE REDES.
-Subestaciones: 1499, 3238, 3870, 1637, 2974, 5290, 1645, 3799, 3800, 1519, 4691, 4739, 4942, 5413, 5617, 1828.
+Subestaciones: 7577, 7578, 7581, 7580, 7534, 7566, 7567, 7537, 7536, 7576, 7568, 7565, 7563, 7570, 7569, 7573, 7574, 7575, 7571, 7572, 7564, 7582, 7592, 7601, 7652, 7612, 7829, 7702, 7879, 7875, 7874, 7876, 7877, 7878, 7880, 7881, 7882, 7883, 7884, 7885, 7835, 9579, 9580, 7890, 9581, 9582, 9578, 9375, 7579, 10126, 7535.
 Fuente extracción: DISPFORM_REQUESTS
 
 Descripción completa:
 MANTENIMIENTO DE REDES.
-VIERNES 11 DE DICIEMBRE DE 2026:
-Circuito : Alto Cayma desde BC - 070108.
-Hora : 08:00 a 13:00 Hrs.
+DOMINGO 13 DE DICIEMBRE DE 2026:
+Circuito : Callalli 22.9 desde REC - 200553.
+Hora : 08:00 a 16:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión.
+Zonas afectadas: Urbanizaciones del distrito de Cabanaconde: Cabanaconde, Cerro El Mirador, Joyas, Media Luna, Pirachapampa, Sangalle, Villa El Colca, Urbanizaciones del distrito de Choco: Choco, Gilla, Humahuato, Llanca, Llatica, Miña, Pachauma, Pallca, Sihuincha, Soro, Ucuchachas, Urbanizaciones del distrito de Huambo: Chinini, Huambo, Urbanizaciones del distrito de Tapay: Anexo El Fure, Anexo San Juan de Chuccho, Barrio Santiago, Belen, Cosñirhua, Malata, Paclla, Puquio, San Juan de Chuccho, Tapay, Tocallo, Turuña.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 7577, 7578, 7581, 7580, 7534, 7566, 7567, 7537, 7536, 7576, 7568, 7565, 7563, 7570, 7569, 7573, 7574, 7575, 7571, 7572, 7564, 7582, 7592, 7601, 7652, 7612, 7829, 7702, 7879, 7875, 7874, 7876, 7877, 7878, 7880, 7881, 7882, 7883, 7884, 7885, 7835, 9579, 9580, 7890, 9581, 9582, 9578, 9375, 7579, 10126, 7535.
+
+====================================================================================================
+ID: 6211
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6211&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 15/12/2026
+Hora inicio: 07:30
+Hora fin: 14:30
+Distrito: Cerro Colorado, Sachaca, de Cerro Colorado, de Sachaca
+Zona afectada: Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Huayco desde REC - 040720.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+MARTES 15 DE DICIEMBRE DE 2026:
+Circuito : Huayco desde REC - 040720.
+Hora : 07:30 a 14:30 Hrs.
 Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del Distrito de Cayma: Advidge, Boulevard Los Arces, Colegio de Ingenieros, Conjunto Multifamiliar Edifica Inversiones del Sur, Quinta Los Andenes de Cayma, Quinta Residencial Mediterráneo, Residencial Los Arces, Residencial Santa Elisa.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1499, 3238, 3870, 1637, 2974, 5290, 1645, 3799, 3800, 1519, 4691, 4739, 4942, 5413, 5617, 1828.
+Zonas afectadas: Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.
+
+====================================================================================================
+ID: 6206
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6206&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 15/12/2026
+Hora inicio: 08:00
+Hora fin: 16:00
+Distrito: Mollendo, de Mollendo
+Zona afectada: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Mejía desde CC - 360116.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 8109, 8110, 8265, 8636.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+MARTES 15 DE DICIEMBRE DE 2026:
+Circuito : Mejía desde CC - 360116.
+Hora : 08:00 a 16:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
+8110, 8265, 8636.
+
+====================================================================================================
+ID: 6207
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6207&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 15/12/2026
+Hora inicio: 08:00
+Hora fin: 16:00
+Distrito: Mollendo, Mejía, de Mollendo, de Mejía
+Zona afectada: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : Mejía desde CC - 360116 y BC - 360111.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 8109, 8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+MARTES 15 DE DICIEMBRE DE 2026:
+Circuito : Mejía desde CC - 360116 y BC - 360111.
+Hora : 08:00 a 16:00 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
+8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.
+
+====================================================================================================
+ID: 6208
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6208&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 16/12/2026
+Hora inicio: 07:30
+Hora fin: 15:30
+Distrito: Arequipa, de Arequipa
+Zona afectada: Urbanizaciones del distrito de Arequipa: Aurora.
+Motivo: Mantenimiento de redes de Media Tensión
+Ubicación: Circuito : La Isla desde BC - 050703.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 2394, 2395, 2790, 2393.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+MIERCOLES 16 DE DICIEMBRE DE 2026:
+Circuito : La Isla desde BC - 050703.
+Hora : 07:30 a 15:30 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión
+Zonas afectadas: Urbanizaciones del distrito de Arequipa: Aurora.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 2394, 2395, 2790, 2393.
