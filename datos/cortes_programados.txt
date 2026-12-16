@@ -1,64 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-13 20:56:15
+fecha_ejecucion: 2026-12-15 23:46:21
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-13
-fecha_inicio: 2026-12-12
-fecha_fin: 2027-01-12
+fecha_base: 2026-12-15
+fecha_inicio: 2026-12-14
+fecha_fin: 2027-01-14
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
-ids_detectados: 20
-eventos_totales_extraidos: 20
+ids_detectados: 22
+eventos_totales_extraidos: 22
 eventos_guardados_en_rango: 6
-output_dir: /tmp/msealk-extraccion-_t43u53m
+output_dir: /tmp/msealk-extraccion-91g8owgb
 ====================================================================================================
-
-====================================================================================================
-ID: 6209
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6209&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 13/12/2026
-Hora inicio: 07:30
-Hora fin: 14:30
-Distrito: Characato, Jose Luis Bustamante, Rivero, Paucarpata, Sabandía, de Characato, de Jose Luis Bustamante, de Paucarpata, de Sabandía
-Zona afectada: Urbanizaciones del Distrito de Characato: Nopal, Urbanizaciones del Distrito de Jose Luis Bustamante y Rivero: Simón Bolívar, Villa Aurora, Urbanizaciones del Distrito de Paucarpata: Simón Bolívar, Urbanizaciones del Distrito de Sabandía: Ccoripata, Characato, Sabandia, Virgen de La Candelaria Zona A, Virgen de La Candelaria Zona B, Virgen de La Candelaria Zona C, Virgen de La Candelaria Zona D, Yumina.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : [607] COLON.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 1308, 2944, 2943, 2942, 2945, 1674, 2766, 2959, 2140, 1311, 2237, 2108, 2238, 3659, 3902, 3900, 1309, 2098, 2946, 1687, 2141, 2134, 3074, 3524, 1393, 1801, 1379, 1310, 2511, 4090, 4089, 4279, 4583, 4747, 4967, 5044, 5121, 5163, 5281, 5284, 5275, 5383, 5379, 5802, 5935, 5933, 10211, 10244, 3905, 1995, 2633, 1306, 1600, 2646, 1303, 1610, 2767, 1301, 4063, 4634, 5278, 5411, 5412, 5424, 5423, 4992, 5574, 10228, 5906.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-DOMINGO 13 DE DICIEMBRE DE 2026:
-Circuito : [607] COLON.
-Hora : 07:30 a 14:30 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del Distrito de Characato: Nopal, Urbanizaciones del Distrito de Jose Luis Bustamante y Rivero: Simón Bolívar, Villa Aurora, Urbanizaciones del Distrito de Paucarpata: Simón Bolívar, Urbanizaciones del Distrito de Sabandía: Ccoripata, Characato, Sabandia, Virgen de La Candelaria Zona A, Virgen de La Candelaria Zona B, Virgen de La Candelaria Zona C, Virgen de La Candelaria Zona D, Yumina.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1308, 2944, 2943, 2942, 2945, 1674, 2766, 2959, 2140, 1311, 2237, 2108, 2238, 3659, 3902, 3900, 1309, 2098, 2946, 1687, 2141, 2134, 3074, 3524, 1393, 1801, 1379, 1310, 2511, 4090, 4089, 4279, 4583, 4747, 4967, 5044, 5121, 5163, 5281, 5284, 5275, 5383, 5379, 5802, 5935, 5933, 10211, 10244, 3905, 1995, 2633, 1306, 1600, 2646, 1303, 1610, 2767, 1301, 4063, 4634, 5278, 5411, 5412, 5424, 5423, 4992, 5574, 10228, 5906.
-
-====================================================================================================
-ID: 6210
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6210&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 13/12/2026
-Hora inicio: 08:00
-Hora fin: 16:00
-Distrito: Cabanaconde, Choco, Huambo, Tapay, de Cabanaconde, de Choco, de Huambo, de Tapay
-Zona afectada: Urbanizaciones del distrito de Cabanaconde: Cabanaconde, Cerro El Mirador, Joyas, Media Luna, Pirachapampa, Sangalle, Villa El Colca, Urbanizaciones del distrito de Choco: Choco, Gilla, Humahuato, Llanca, Llatica, Miña, Pachauma, Pallca, Sihuincha, Soro, Ucuchachas, Urbanizaciones del distrito de Huambo: Chinini, Huambo, Urbanizaciones del distrito de Tapay: Anexo El Fure, Anexo San Juan de Chuccho, Barrio Santiago, Belen, Cosñirhua, Malata, Paclla, Puquio, San Juan de Chuccho, Tapay, Tocallo, Turuña.
-Motivo: Mantenimiento de redes de Media Tensión.
-Ubicación: Circuito : Callalli 22.9 desde REC - 200553.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 7577, 7578, 7581, 7580, 7534, 7566, 7567, 7537, 7536, 7576, 7568, 7565, 7563, 7570, 7569, 7573, 7574, 7575, 7571, 7572, 7564, 7582, 7592, 7601, 7652, 7612, 7829, 7702, 7879, 7875, 7874, 7876, 7877, 7878, 7880, 7881, 7882, 7883, 7884, 7885, 7835, 9579, 9580, 7890, 9581, 9582, 9578, 9375, 7579, 10126, 7535.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-DOMINGO 13 DE DICIEMBRE DE 2026:
-Circuito : Callalli 22.9 desde REC - 200553.
-Hora : 08:00 a 16:00 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión.
-Zonas afectadas: Urbanizaciones del distrito de Cabanaconde: Cabanaconde, Cerro El Mirador, Joyas, Media Luna, Pirachapampa, Sangalle, Villa El Colca, Urbanizaciones del distrito de Choco: Choco, Gilla, Humahuato, Llanca, Llatica, Miña, Pachauma, Pallca, Sihuincha, Soro, Ucuchachas, Urbanizaciones del distrito de Huambo: Chinini, Huambo, Urbanizaciones del distrito de Tapay: Anexo El Fure, Anexo San Juan de Chuccho, Barrio Santiago, Belen, Cosñirhua, Malata, Paclla, Puquio, San Juan de Chuccho, Tapay, Tocallo, Turuña.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 7577, 7578, 7581, 7580, 7534, 7566, 7567, 7537, 7536, 7576, 7568, 7565, 7563, 7570, 7569, 7573, 7574, 7575, 7571, 7572, 7564, 7582, 7592, 7601, 7652, 7612, 7829, 7702, 7879, 7875, 7874, 7876, 7877, 7878, 7880, 7881, 7882, 7883, 7884, 7885, 7835, 9579, 9580, 7890, 9581, 9582, 9578, 9375, 7579, 10126, 7535.
 
 ====================================================================================================
 ID: 6211
@@ -153,3 +107,49 @@ Hora : 07:30 a 15:30 Hrs.
 Motivo : Mantenimiento de redes de Media Tensión
 Zonas afectadas: Urbanizaciones del distrito de Arequipa: Aurora.
 Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 2394, 2395, 2790, 2393.
+
+====================================================================================================
+ID: 6212
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6212&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 17/12/2026
+Hora inicio: 07:30
+Hora fin: 14:30
+Distrito: Jose Luis Bustamante, Rivero, Sabandia, Socabaya, de Jose Luis Bustamante, de Sabandia, de Socabaya
+Zona afectada: Urbanizaciones del distrito de Jose Luis Bustamante y Rivero: 13 de Enero, Las Casuarinas, Urbanizaciones del distrito de Sabandia: Centro Cultural Rosaspata, Los Balcones de Umapalca, Urbanizaciones del distrito de Socabaya: 24 de Junio, Abelardo Quiñonez, Asermul, Bellapampa, Ciudad Mi Trabajo, El Porvenir, La Chuca, La Polar, La Pradera II, Lara, Lara Tradicional, Las Casuarinas, Las Magnolias, Los Prados, San Martin de Socabaya, Socabaya, Triangulo de Socabaya.
+Motivo: Mantenimiento de redes de Media Tensión, cambio de tramo autoportante y podado de árboles
+Ubicación: Circuito : [604] CIUDAD MI TRABAJO.
+Título: MANTENIMIENTO DE REDES. SUSPENDIDO
+Subestaciones: 3285, 2787, 2484, 1677, 2488, 1863, 1996, 1319, 2477, 2816, 2562, 2563, 3304, 1320, 2565, 1986, 3390, 1720, 3779, 3780, 2566, 3310, 1325, 1183, 2815, 2476, 1242, 2036, 2478, 2482, 2481, 2480, 2479, 2483, 3308, 3309, 3306, 1549, 2654, 2797, 2564, 3307, 1020, 2578, 1997, 1327, 1048, 2663, 1469, 3526, 3614, 1928, 1805, 2475, 4092, 4539, 4710, 4910, 4957, 4996, 1323, 5096, 5097, 5336, 5684, 5703, 5778, 5822, 10033, 10217, 10051, 2569, 1331, 10041, 10331.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+JUEVES 17 DE DICIEMBRE DE 2026:
+Circuito : [604] CIUDAD MI TRABAJO.
+Hora : 07:30 a 14:30 Hrs.
+Motivo : Mantenimiento de redes de Media Tensión, cambio de tramo autoportante y podado de árboles
+Zonas afectadas: Urbanizaciones del distrito de Jose Luis Bustamante y Rivero: 13 de Enero, Las Casuarinas, Urbanizaciones del distrito de Sabandia: Centro Cultural Rosaspata, Los Balcones de Umapalca, Urbanizaciones del distrito de Socabaya: 24 de Junio, Abelardo Quiñonez, Asermul, Bellapampa, Ciudad Mi Trabajo, El Porvenir, La Chuca, La Polar, La Pradera II, Lara, Lara Tradicional, Las Casuarinas, Las Magnolias, Los Prados, San Martin de Socabaya, Socabaya, Triangulo de Socabaya.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3285, 2787, 2484, 1677, 2488, 1863, 1996, 1319, 2477, 2816, 2562, 2563, 3304, 1320, 2565, 1986, 3390, 1720, 3779, 3780, 2566, 3310, 1325, 1183, 2815, 2476, 1242, 2036, 2478, 2482, 2481, 2480, 2479, 2483, 3308, 3309, 3306, 1549, 2654, 2797, 2564, 3307, 1020, 2578, 1997, 1327, 1048, 2663, 1469, 3526, 3614, 1928, 1805, 2475, 4092, 4539, 4710, 4910, 4957, 4996, 1323, 5096, 5097, 5336, 5684, 5703, 5778, 5822, 10033, 10217, 10051, 2569, 1331, 10041, 10331.
+
+====================================================================================================
+ID: 6213
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6213&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 17/12/2026
+Hora inicio: 07:30
+Hora fin: 10:30
+Distrito: Alto Selva Alegre, Mariano Melgar, Miraflores, de Alto Selva Alegre, de Mariano Melgar, de Miraflores
+Zona afectada: Urbanizaciones del distrito de Alto Selva Alegre: Asociación de Granjeros San Lázaro y Pequeños Industriales, Bella Esperanza, Bella Esperanza Ampliación Zona A y B, Javier Heraud, Prog Municipal de Pequeña Industria, Urbanizaciones del distrito de Mariano Melgar: A. H. Berlin II, A.H. Berlín, El Mirador Zona I, El Mirador Zona II, El Mirador Zona III, Pequeños Talleres Sr. de Los Milagros Zona IV, Pueblo Libre, San Francisco de Asís, y otras urb. si nombre, Urbanizaciones del distrito de Miraflores: C. Granja Viv. San Lázaro Zona A, Los Girasoles II, Los Girasoles Zona B, Nuevo Amanecer, San Francisco de Asís.
+Motivo: Mantenimiento de Redes de Media Tensión
+Ubicación: Circuito : [904] GALAXIA.
+Título: MANTENIMIENTO DE REDES.
+Subestaciones: 3758, 1182, 2587, 3354, 3375, 3376, 3643, 3630, 2588, 4050, 4413, 4530, 4566, 4840, 4771, 4770, 4772, 5092, 5091, 5173, 5525, 5526, 5550, 3642, 3641, 4049, 10340.
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+MANTENIMIENTO DE REDES.
+JUEVES 17 DE DICIEMBRE DE 2026:
+Circuito : [904] GALAXIA.
+Hora : 07:30 a 10:30 Hrs.
+Motivo : Mantenimiento de Redes de Media Tensión
+Zonas afectadas: Urbanizaciones del distrito de Alto Selva Alegre: Asociación de Granjeros San Lázaro y Pequeños Industriales, Bella Esperanza, Bella Esperanza Ampliación Zona A y B, Javier Heraud, Prog Municipal de Pequeña Industria, Urbanizaciones del distrito de Mariano Melgar: A. H. Berlin II, A.H. Berlín, El Mirador Zona I, El Mirador Zona II, El Mirador Zona III, Pequeños Talleres Sr. de Los Milagros Zona IV, Pueblo Libre, San Francisco de Asís, y otras urb. si nombre, Urbanizaciones del distrito de Miraflores: C. Granja Viv. San Lázaro Zona A, Los Girasoles II, Los Girasoles Zona B, Nuevo Amanecer, San Francisco de Asís.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3758, 1182, 2587, 3354, 3375, 3376, 3643, 3630, 2588, 4050, 4413, 4530, 4566, 4840, 4771, 4770, 4772, 5092, 5091, 5173, 5525, 5526, 5550, 3642, 3641, 4049, 10340.
