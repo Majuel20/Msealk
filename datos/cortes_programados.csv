@@ -1,27 +1,4 @@
 ﻿id,fecha,hora_inicio,hora_fin,distrito,zona_afectada,motivo,ubicacion,titulo,subestaciones,descripcion,categoria,todo_el_dia,periodicidad,datos_adjuntos,tipo_contenido,creado,modificado,creado_por,modificado_por,inicio_raw,fin_raw,inicio_iso,fin_iso,url,fuente_extraccion,hash
-6211,15/12/2026,07:30,14:30,"Cerro Colorado, Sachaca, de Cerro Colorado, de Sachaca","Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.",Mantenimiento de redes de Media Tensión,Circuito : Huayco desde REC - 040720.,MANTENIMIENTO DE REDES.,"3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.","MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Huayco desde REC - 040720.
-Hora : 07:30 a 14:30 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.",,,,,Evento,el 13/12/2026 14:44 por Cuenta del sistema,13/12/2026 14:44,Cuenta del sistema,Cuenta del sistema,15/12/2026 7:30,15/12/2026 14:30,2026-12-15T07:30:00,2026-12-15T14:30:00,https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6211&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx,DISPFORM_REQUESTS,0a1ffde3740a69ab5322e9509c2354001326fabfa9269c372a3271bd4d1cf765
-6206,15/12/2026,08:00,16:00,"Mollendo, de Mollendo","Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.",Mantenimiento de redes de Media Tensión,Circuito : Mejía desde CC - 360116.,MANTENIMIENTO DE REDES.,"8109, 8110, 8265, 8636.","MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Mejía desde CC - 360116.
-Hora : 08:00 a 16:00 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
-8110, 8265, 8636.",,,,,Evento,el 13/12/2026 14:34 por Cuenta del sistema,13/12/2026 14:34,Cuenta del sistema,Cuenta del sistema,15/12/2026 8:00,15/12/2026 16:00,2026-12-15T08:00:00,2026-12-15T16:00:00,https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6206&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx,DISPFORM_REQUESTS,e4c956707a9537c664bc6b1887f7369fc489832321092758c9d32dd8c61737a4
-6207,15/12/2026,08:00,16:00,"Mollendo, Mejía, de Mollendo, de Mejía","Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.",Mantenimiento de redes de Media Tensión,Circuito : Mejía desde CC - 360116 y BC - 360111.,MANTENIMIENTO DE REDES.,"8109, 8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.","MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Mejía desde CC - 360116 y BC - 360111.
-Hora : 08:00 a 16:00 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
-8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.",,,,,Evento,el 13/12/2026 14:41 por Cuenta del sistema,13/12/2026 14:41,Cuenta del sistema,Cuenta del sistema,15/12/2026 8:00,15/12/2026 16:00,2026-12-15T08:00:00,2026-12-15T16:00:00,https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6207&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx,DISPFORM_REQUESTS,5d9978760e0ff45b0cdb81ae42adc48a51bbdaf2304d9a57413c6507cc793b67
 6208,16/12/2026,07:30,15:30,"Arequipa, de Arequipa",Urbanizaciones del distrito de Arequipa: Aurora.,Mantenimiento de redes de Media Tensión,Circuito : La Isla desde BC - 050703.,MANTENIMIENTO DE REDES.,"2394, 2395, 2790, 2393.","MANTENIMIENTO DE REDES.
 MIERCOLES 16 DE DICIEMBRE DE 2026:
 Circuito : La Isla desde BC - 050703.

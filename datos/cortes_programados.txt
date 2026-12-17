@@ -1,89 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-16 14:56:06
+fecha_ejecucion: 2026-12-17 11:36:32
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-16
-fecha_inicio: 2026-12-15
-fecha_fin: 2027-01-15
+fecha_base: 2026-12-17
+fecha_inicio: 2026-12-16
+fecha_fin: 2027-01-16
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 22
 eventos_totales_extraidos: 22
-eventos_guardados_en_rango: 6
-output_dir: /tmp/msealk-extraccion-9q0dtz_v
+eventos_guardados_en_rango: 3
+output_dir: /tmp/msealk-extraccion-o_v8h1cj
 ====================================================================================================
-
-====================================================================================================
-ID: 6211
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6211&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 15/12/2026
-Hora inicio: 07:30
-Hora fin: 14:30
-Distrito: Cerro Colorado, Sachaca, de Cerro Colorado, de Sachaca
-Zona afectada: Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : Huayco desde REC - 040720.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Huayco desde REC - 040720.
-Hora : 07:30 a 14:30 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Cerro Colorado: Semi-Rural Pachacutec Grupo 18, otras urb. sin nombre, Urbanizaciones del distrito de Sachaca: Avisur, otras urb. sin nombre.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3136, 2052, 3892, 2139, 1521, 2054, 1528, 3865, 2055, 1909, 2980, 2982, 2991, 3969, 2066, 3279, 3584, 3719, 1636, 4314, 2656, 3737, 5509, 2057, 3331, 4072, 4294, 4399, 4461, 4593, 4652, 5644, 4865, 4904, 5043, 5347, 3925, 5210, 5207, 5208, 2983, 5723, 5918, 2196, 2601, 2968, 4598, 10107.
-
-====================================================================================================
-ID: 6206
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6206&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 15/12/2026
-Hora inicio: 08:00
-Hora fin: 16:00
-Distrito: Mollendo, de Mollendo
-Zona afectada: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : Mejía desde CC - 360116.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 8109, 8110, 8265, 8636.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Mejía desde CC - 360116.
-Hora : 08:00 a 16:00 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
-8110, 8265, 8636.
-
-====================================================================================================
-ID: 6207
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6207&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 15/12/2026
-Hora inicio: 08:00
-Hora fin: 16:00
-Distrito: Mollendo, Mejía, de Mollendo, de Mejía
-Zona afectada: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : Mejía desde CC - 360116 y BC - 360111.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 8109, 8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MARTES 15 DE DICIEMBRE DE 2026:
-Circuito : Mejía desde CC - 360116 y BC - 360111.
-Hora : 08:00 a 16:00 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Mollendo: Carretera Panamericana Sur km. 8, Irrigación Ensenada Mejia Mollendo, granja Santa María, San José. Urbanizaciones del distrito de Mejía: Carretera Mollendo Mejía km. 8.5, Sombrero Chico.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 8109,
-8110, 8265, 8636, 8153, 8152, 8574, 8151, 8244.
 
 ====================================================================================================
 ID: 6208
