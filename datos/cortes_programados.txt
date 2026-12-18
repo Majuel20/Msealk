@@ -1,41 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-17 11:36:32
+fecha_ejecucion: 2026-12-18 11:15:42
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-17
-fecha_inicio: 2026-12-16
-fecha_fin: 2027-01-16
+fecha_base: 2026-12-18
+fecha_inicio: 2026-12-17
+fecha_fin: 2027-01-17
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 22
 eventos_totales_extraidos: 22
-eventos_guardados_en_rango: 3
-output_dir: /tmp/msealk-extraccion-o_v8h1cj
+eventos_guardados_en_rango: 2
+output_dir: /tmp/msealk-extraccion-5b2nam4t
 ====================================================================================================
-
-====================================================================================================
-ID: 6208
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6208&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 16/12/2026
-Hora inicio: 07:30
-Hora fin: 15:30
-Distrito: Arequipa, de Arequipa
-Zona afectada: Urbanizaciones del distrito de Arequipa: Aurora.
-Motivo: Mantenimiento de redes de Media Tensión
-Ubicación: Circuito : La Isla desde BC - 050703.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 2394, 2395, 2790, 2393.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MIERCOLES 16 DE DICIEMBRE DE 2026:
-Circuito : La Isla desde BC - 050703.
-Hora : 07:30 a 15:30 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión
-Zonas afectadas: Urbanizaciones del distrito de Arequipa: Aurora.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 2394, 2395, 2790, 2393.
 
 ====================================================================================================
 ID: 6212
