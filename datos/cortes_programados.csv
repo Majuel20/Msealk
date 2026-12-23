@@ -1,10 +1,4 @@
 ﻿id,fecha,hora_inicio,hora_fin,distrito,zona_afectada,motivo,ubicacion,titulo,subestaciones,descripcion,categoria,todo_el_dia,periodicidad,datos_adjuntos,tipo_contenido,creado,modificado,creado_por,modificado_por,inicio_raw,fin_raw,inicio_iso,fin_iso,url,fuente_extraccion,hash
-6217,21/12/2026,10:00,15:00,"Arequipa, de Arequipa","Av. Daniel Alcides Carrión, Urb. San Jerónimo, Cooperativa Sidsur, Urb. Los Vilcos (distrito de Arequipa).",Cambio de transformador de 200 KVA.,Circuito : SED 1283.,MANTENIMIENTO DE REDES.,,"MANTENIMIENTO DE REDES.
-LUNES 21 DE DICIEMBRE DE 2026.
-Circuito : SED 1283.
-Hora : 10:00 a 15:00 Hrs.
-Motivo : Cambio de transformador de 200 KVA.
-Zonas afectadas: Av. Daniel Alcides Carrión, Urb. San Jerónimo, Cooperativa Sidsur, Urb. Los Vilcos (distrito de Arequipa).",,,,,Evento,el 18/12/2026 16:28 por Cuenta del sistema,18/12/2026 18:00,Cuenta del sistema,Cuenta del sistema,21/12/2026 10:00,21/12/2026 15:00,2026-12-21T10:00:00,2026-12-21T15:00:00,https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6217&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx,DISPFORM_REQUESTS,6714516dfc4c9d5054d82cc7930ae627adec5e336a0b81b4b5bd332999ab576d
 6214,22/12/2026,07:30,10:30,"Samuel Pastor, de Samuel Pastor","Urbanizaciones del Distrito Samuel Pastor: A.H. Alta Vista, A.H. Alto Luren, A.H. Taller Huaco, AA.HH. Bella Union, Almirante Grau, Alto Buenos Aires, Centro Poblado Linares, Cristo Rey, Habitad For Humanity, La Rinconada, Los Olivos, Pueblo Nuevo, Señor de Luren, Villa Don Jorge, Villa Mrina, Virgen de La Candelaria.",Reemplazo de seccionadores en la,Circuito : [4007] CRISTO REY.,MANTENIMIENTO DE REDES.,"9193, 9192, 9118, 9119, 9169, 9129, 9226, 9227, 9228, 9225, 9224, 9223, 9222, 9231, 9266, 9274, 9275, 9289, 9290, 9306, 9307, 9318, 9333, 9340, 9341, 9330, 9331, 9369.","MANTENIMIENTO DE REDES.
 MARTES 22 DE DICIEMBRE DE 2026:
 Circuito : [4007] CRISTO REY.
