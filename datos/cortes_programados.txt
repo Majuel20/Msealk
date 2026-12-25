@@ -1,63 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-24 12:16:59
+fecha_ejecucion: 2026-12-25 12:15:05
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-24
-fecha_inicio: 2026-12-23
-fecha_fin: 2027-01-23
+fecha_base: 2026-12-25
+fecha_inicio: 2026-12-24
+fecha_fin: 2027-01-24
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 29
 eventos_totales_extraidos: 29
-eventos_guardados_en_rango: 3
-output_dir: /tmp/msealk-extraccion-0cq499m6
+eventos_guardados_en_rango: 1
+output_dir: /tmp/msealk-extraccion-eid97dxk
 ====================================================================================================
-
-====================================================================================================
-ID: 6215
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6215&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 23/12/2026
-Hora inicio: 07:30
-Hora fin: 10:30
-Distrito: Mariano Melgar, Miraflores, de Mariano Melgar, de Miraflores
-Zona afectada: Urbanizaciones del distrito de Mariano Melgar: Alto Mariano Bustamante, Alto San Martin, Atalaya II, Atalaya Zona A, Atalaya Zona B, Buena Vista, Generalísimo José de San Martin, José Maria Arguedas, Los Alpes, Los Balcones, Mariano Bustamante, Mariano Melgar, Pequeños Talleres Sr. de Los Milagros Zona I, Sin Nombre, Urbanizaciones del distrito de Miraflores: Villa Alto Cenepa.
-Motivo: Reemplazo de seccionadores en Media Tensión en la
-Ubicación: Circuito : Miguel Grau desde REC - 050302.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 1944, 1943, 1191, 1435, 1003, 1721, 1716, 1189, 3825, 3538, 2878, 3539, 2209, 2100, 5715, 2287, 3050, 2555, 3703, 1617, 1494, 1561, 3450, 4137, 3752, 2156, 4532, 4529, 4773, 1431, 5875, 5939, 10106.
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MIERCOLES 23 DE DICIEMBRE DE 2026.
-Circuito : Miguel Grau desde REC - 050302.
-Hora : 07:30 a 10:30 Hrs.
-Motivo : Reemplazo de seccionadores en Media Tensión en la SED 1431
-Zonas afectadas: Urbanizaciones del distrito de Mariano Melgar: Alto Mariano Bustamante, Alto San Martin, Atalaya II, Atalaya Zona A, Atalaya Zona B, Buena Vista, Generalísimo José de San Martin, José Maria Arguedas, Los Alpes, Los Balcones, Mariano Bustamante, Mariano Melgar, Pequeños Talleres Sr. de Los Milagros Zona I, Sin Nombre, Urbanizaciones del distrito de Miraflores: Villa Alto Cenepa.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 1944, 1943, 1191, 1435, 1003, 1721, 1716, 1189, 3825, 3538, 2878, 3539, 2209, 2100, 5715, 2287, 3050, 2555, 3703, 1617, 1494, 1561, 3450, 4137, 3752, 2156, 4532, 4529, 4773, 1431, 5875, 5939, 10106.
-
-====================================================================================================
-ID: 6216
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6216&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 23/12/2026
-Hora inicio: 08:00
-Hora fin: 13:00
-Distrito: Arequipa, de Arequipa
-Zona afectada: Calle San Camilo cuadra 1 y 2 (distrito de Arequipa).
-Motivo: Cambio de transformador de 200 kVA.
-Ubicación: Circuito : SED 3586.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-MIERCOLES 23 DE DICIEMBRE DE 2026.
-Circuito : SED 3586.
-Hora : 08:00 a 13:00 Hrs.
-Motivo : Cambio de transformador de 200 kVA.
-Zonas afectadas: Calle San Camilo cuadra 1 y 2 (distrito de Arequipa).
 
 ====================================================================================================
 ID: 6220
