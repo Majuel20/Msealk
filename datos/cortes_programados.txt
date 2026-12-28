@@ -1,40 +1,18 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-27 11:58:50
+fecha_ejecucion: 2026-12-28 15:50:14
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-27
-fecha_inicio: 2026-12-26
-fecha_fin: 2027-01-26
+fecha_base: 2026-12-28
+fecha_inicio: 2026-12-27
+fecha_fin: 2027-01-27
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
 ids_detectados: 33
 eventos_totales_extraidos: 33
-eventos_guardados_en_rango: 5
-output_dir: /tmp/msealk-extraccion-c62d7ozt
+eventos_guardados_en_rango: 4
+output_dir: /tmp/msealk-extraccion-rnwzrdvu
 ====================================================================================================
-
-====================================================================================================
-ID: 6220
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6220&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 26/12/2026
-Hora inicio: 08:00
-Hora fin: 08:30
-Distrito: Alto Selva Alegre, de Alto Selva Alegre
-Zona afectada: Av. Argentina, Calle 13 de Abril, Calle Los Andes, Calle América, PJ Alto de Selva Alegre (distrito de Alto Selva Alegre).
-Motivo: Modificar la regulación de tensión en transformador de distribución.
-Ubicación: Circuito : SED 3043.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 
-Fuente extracción: DISPFORM_REQUESTS
-
-Descripción completa:
-MANTENIMIENTO DE REDES.
-SABADO 26 DE DICIEMBRE DE 2026.
-Circuito : SED 3043.
-Hora : 08:00 a 08:30 Hrs.
-Motivo : Modificar la regulación de tensión en transformador de distribución.
-Zonas afectadas: Av. Argentina, Calle 13 de Abril, Calle Los Andes, Calle América, PJ Alto de Selva Alegre (distrito de Alto Selva Alegre).
 
 ====================================================================================================
 ID: 6221
