@@ -1,38 +1,61 @@
 EXTRACCIÓN COMPLETA DE CORTES PROGRAMADOS SEAL
 ====================================================================================================
-fecha_ejecucion: 2026-12-31 12:55:29
+fecha_ejecucion: 2027-01-02 11:55:37
 fuente: https://www.seal.com.pe/clientes/SitePages/Cortes.aspx
-fecha_base: 2026-12-31
-fecha_inicio: 2026-12-30
-fecha_fin: 2027-01-30
+fecha_base: 2027-01-02
+fecha_inicio: 2027-01-01
+fecha_fin: 2027-02-01
 dias_atras: 1
 dias_adelante: 30
 metodo_ids: REQUESTS_STATIC
-ids_detectados: 33
-eventos_totales_extraidos: 33
-eventos_guardados_en_rango: 1
-output_dir: /tmp/msealk-extraccion-9275m62_
+ids_detectados: 5
+eventos_totales_extraidos: 5
+eventos_guardados_en_rango: 2
+output_dir: /tmp/msealk-extraccion-swptv864
 ====================================================================================================
 
 ====================================================================================================
-ID: 6222
-URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6222&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
-Fecha: 30/12/2026
-Hora inicio: 07:30
-Hora fin: 14:30
-Distrito: Jose Luis Bustamante, Rivero, Sabandia, Socabaya, de Jose Luis Bustamante, de Sabandia, de Socabaya
-Zona afectada: Urbanizaciones del distrito de Jose Luis Bustamante y Rivero: 13 de Enero, Las Casuarinas, Urbanizaciones del distrito de Sabandia: Centro Cultural Rosaspata, Los Balcones de Umapalca, Urbanizaciones del distrito de Socabaya: 24 de Junio, Abelardo Quiñonez, Asermul, Bellapampa, Ciudad Mi Trabajo, El Porvenir, La Chuca, La Polar, La Pradera II, Lara, Lara Tradicional, Las Casuarinas, Las Magnolias, Los Prados, San Martin de Socabaya, Socabaya, Triangulo de Socabaya.
-Motivo: Mantenimiento de redes de Media Tensión, cambio de tramo autoportante en media tensión y podado de árboles
-Ubicación: Circuito : [604] CIUDAD MI TRABAJO.
-Título: MANTENIMIENTO DE REDES.
-Subestaciones: 3285, 2787, 2484, 1677, 2488, 1863, 1996, 1319, 2477, 2816, 2562, 2563, 3304, 1320, 2565, 1986, 3390, 1720, 3779, 3780, 2566, 3310, 1325, 1183, 2815, 2476, 1242, 2036, 2478, 2482, 2481, 2480, 2479, 2483, 3308, 3309, 3306, 1549, 2654, 2797, 2564, 3307, 1020, 2578, 1997, 1327, 1048, 2663, 1469, 3526, 3614, 1928, 1805, 2475, 4092, 4539, 4710, 4910, 4957, 4996, 1323, 5096, 5097, 5336, 5684, 5703, 5778, 5822, 10033, 10217, 10051, 2569, 1331, 10041, 10331
+ID: 6225
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6225&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 05/01/2027
+Hora inicio: 07:00
+Hora fin: 11:00
+Distrito: Paucarpata, de Paucarpata
+Zona afectada: Urbanizaciones del distrito de Paucarpata: Virgen de Chapi Zona A.
+Motivo: Izaje de poste CAC 14/400 entre las EMT 41592 y 41593. Montaje de armados con ferretería y aisladores poliméricos. Derivación y conexión de una nueva
+Ubicación: Circuito : Santa María desde REC - 200467.
+Título: REFORZAMIENTO DE REDES.
+Subestaciones: 5997, 5998, 5999, 10000.
 Fuente extracción: DISPFORM_REQUESTS
 
 Descripción completa:
-MANTENIMIENTO DE REDES.
-MIERCOLES 30 DE DICIEMBRE DE 2026:
-Circuito : [604] CIUDAD MI TRABAJO.
-Hora : 07:30 a 14:30 Hrs.
-Motivo : Mantenimiento de redes de Media Tensión, cambio de tramo autoportante en media tensión y podado de árboles
-Zonas afectadas: Urbanizaciones del distrito de Jose Luis Bustamante y Rivero: 13 de Enero, Las Casuarinas, Urbanizaciones del distrito de Sabandia: Centro Cultural Rosaspata, Los Balcones de Umapalca, Urbanizaciones del distrito de Socabaya: 24 de Junio, Abelardo Quiñonez, Asermul, Bellapampa, Ciudad Mi Trabajo, El Porvenir, La Chuca, La Polar, La Pradera II, Lara, Lara Tradicional, Las Casuarinas, Las Magnolias, Los Prados, San Martin de Socabaya, Socabaya, Triangulo de Socabaya.
-Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 3285, 2787, 2484, 1677, 2488, 1863, 1996, 1319, 2477, 2816, 2562, 2563, 3304, 1320, 2565, 1986, 3390, 1720, 3779, 3780, 2566, 3310, 1325, 1183, 2815, 2476, 1242, 2036, 2478, 2482, 2481, 2480, 2479, 2483, 3308, 3309, 3306, 1549, 2654, 2797, 2564, 3307, 1020, 2578, 1997, 1327, 1048, 2663, 1469, 3526, 3614, 1928, 1805, 2475, 4092, 4539, 4710, 4910, 4957, 4996, 1323, 5096, 5097, 5336, 5684, 5703, 5778, 5822, 10033, 10217, 10051, 2569, 1331, 10041, 10331
+REFORZAMIENTO DE REDES.
+MARTES 05 DE ENERO DE 2027:
+Circuito : Santa María desde REC - 200467.
+Hora : 07:00 a 11:00 Hrs.
+Motivo : Izaje de poste CAC 14/400 entre las EMT 41592 y 41593. Montaje de armados con ferretería y aisladores poliméricos. Derivación y conexión de una nueva SED de 100 kVA.
+Zonas afectadas: Urbanizaciones del distrito de Paucarpata: Virgen de Chapi Zona A.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 5997, 5998, 5999, 10000.
+
+====================================================================================================
+ID: 6226
+URL: https://www.seal.com.pe/clientes/Lists/Calendario/DispForm.aspx?ID=6226&Source=https%3A%2F%2Fwww.seal.com.pe%2Fclientes%2FSitePages%2FCortes.aspx
+Fecha: 06/01/2027
+Hora inicio: 07:00
+Hora fin: 11:00
+Distrito: Majes, de Majes
+Zona afectada: Urbanizaciones del distrito de Majes: AVG Aspein, AVG Los Olivos, Futuros Forjadores de Majes - Aspein Sector 1 y 6, La Nueva Arequipa de Majes Zona A, La Nueva Arequipa de Majes Zona B, La Nueva Arequipa de Majes Zona C.
+Motivo: Montaje de armado para la derivación y conexión de nueva red primaria de distribución y dos nuevas
+Ubicación: Circuito : Pionero I desde CC - 950311.
+Título: REFORZAMIENTO DE REDES.
+Subestaciones: 7867, 7660, 8986, 8987, 8715, 8716, 8973, 8992, 8993, 8994, 8995, 8996, 8997, 8999, 8998, 8965, 8959, 8718, 8719, 8717, 8721, 8720
+Fuente extracción: DISPFORM_REQUESTS
+
+Descripción completa:
+REFORZAMIENTO DE REDES.
+MIERCOLES 06 DE ENERO DE 2027:
+Circuito : Pionero I desde CC - 950311.
+Hora : 07:00 a 11:00 Hrs.
+Motivo : Montaje de armado para la derivación y conexión de nueva red primaria de distribución y dos nuevas SED de 50 kVA cada una.
+Zonas afectadas: Urbanizaciones del distrito de Majes: AVG Aspein, AVG Los Olivos, Futuros Forjadores de Majes - Aspein Sector 1 y 6, La Nueva Arequipa de Majes Zona A, La Nueva Arequipa de Majes Zona B, La Nueva Arequipa de Majes Zona C.
+Subestaciones eléctricas de distribución (SED), involucradas según zonas afectadas líneas arriba: 7867, 7660, 8986, 8987, 8715, 8716, 8973, 8992, 8993, 8994, 8995, 8996, 8997, 8999, 8998, 8965, 8959, 8718, 8719, 8717, 8721, 8720
